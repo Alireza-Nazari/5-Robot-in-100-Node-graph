@@ -2,7 +2,7 @@
 
 **Author:** Alireza Nazari
 
-A solver for the *Lost Robots Retrieval* problem (پروژه بازیابی ربات‌های گمشده), a
+A solver for the *Lost Robots Retrieval* problem Finding lost Robots, a
 project for the **Advanced Algorithms** course. A number of rescue robots are
 stranded somewhere in a weighted city graph. A team of student scouts can report
 whether a robot is at a given vertex — but some students **lie** at fixed
