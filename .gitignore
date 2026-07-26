@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Runtime logs
+logs/
+
+# Local benchmark output
+benchmark_results.txt
